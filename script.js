@@ -1,234 +1,1445 @@
-const cars = [
- 
-{
-  name: "Mercedes-Benz S-Class",
-  fuel: "Petrol",
-  transmission: "Automatic",
-  engine: "3.0L",
-  type: "Sedan",
-  year: 2022,
-  price: 62900,
-  mileage: "18,000 miles",
-  image: "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=80",
-    "https://img-ik.cars.co.za/news-site-za/images/2020/09/2021-mercedes-benz-s-class-rearopen.jpg?tr=w-1200%2Ch-800",
-    "https://www.vegasautogallery.com/imagetag/1955/44/l/Used-2022-Mercedes-Benz-S-Class-S-580-1666039473.jpg",
-    "https://ksa.motory.com/tinymce/eyjrzxkioijuzhn0b2nrl2ltywdlcy9zdg9jay83owfkotziyzm5ymzlyjc0mgmyzdgwntu5otewmgnhmwzkntdhnjq0lzixote3ov8wodg3mdjfztmwmze0ymvkotjimjiynjkynjk5njc1mdy0njnmyzixzjdfos5qcgcilcjidwnrzxqioijhdxrvznmilcjsyxn0.webp"
-  ]
-},
-  {
-  name: "Porsche 911 Carrera",
-  badge: "FEATURED",
-  fuel: "Petrol",
-  transmission: "Automatic",
-  engine: "3.0L",
-  type: "Sports",
-  year: 2021,
-  price: 89900,
-  mileage: "12,500 miles",
-  image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1550855909-f317fdd57f5a?auto=format&fit=crop&w=900&q=80",
-    "https://www.clinkardcars.co.uk/blobs/Images/Stock/706/a8f53d2c-8ad6-4f34-b72e-d627ccca1bb9.jpg?height=1333&width=2000"
-  ]
-},
- {
-  name: "BMW X5",
-  badge: "LOW MILEAGE",
-  fuel: "Diesel",
-  transmission: "Automatic",
-  engine: "3.0L",
-  type: "SUV",
-  year: 2022,
-  price: 54900,
-  mileage: "22,000 miles",
-  image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=900&q=80"
-  ]
-},
- {
-  name: "Audi A7",
-  fuel: "Petrol",
-  transmission: "Automatic",
-  engine: "3.0L",
-  type: "Sedan",
-  year: 2021,
-  price: 45900,
-  mileage: "26,000 miles",
-  image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1606152421802-db97b9c7a11b?auto=format&fit=crop&w=900&q=80"
-  ]
-},
-  {
-  name: "Range Rover Sport",
-  badge: "JUST ARRIVED",
-  fuel: "Diesel",
-  transmission: "Automatic",
-  engine: "3.0L",
-  type: "SUV",
-  year: 2022,
-  price: 71900,
-  mileage: "19,000 miles",
-  image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1518987048-93e29699e79a?auto=format&fit=crop&w=900&q=80"
-  ]
-},
-{
-  name: "Chevrolet Corvette",
-  fuel: "Petrol",
-  transmission: "Automatic",
-  engine: "6.2L",
-  type: "Sports",
-  year: 2023,
-  price: 78900,
-  mileage: "8,500 miles",
-  image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80",
-  images: [
-    "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=900&q=80",
-    "https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?auto=format&fit=crop&w=900&q=80"
-  ]
-},
-];
+/* =========================================
+   APEX MOTORS — VERSION 9.1
+   SUPABASE + ADMIN + ENQUIRIES
+   MULTI-PHOTO UPLOADS + VEHICLE GALLERIES
+========================================= */
 
-const grid = document.getElementById("carGrid");
-const search = document.getElementById("search");
-const category = document.getElementById("category");
-const sort = document.getElementById("sort");
+// =========================================
+// 1. SUPABASE CONFIGURATION
+// =========================================
 
-function renderCars() {
-  const query = search.value.toLowerCase();
-  const selected = category.value;
-  const maxPrice = document.getElementById("maxPrice")?.value;
+const SUPABASE_URL = "https://yayrhapwtnbbqggvpzxq.supabase.co";
 
- let results = cars.filter(car =>
-  car.name.toLowerCase().includes(query) &&
-  (selected === "all" || car.type === selected) &&
-  (!maxPrice || car.price <= Number(maxPrice))
+// PASTE YOUR EXISTING PUBLISHABLE KEY HERE.
+// Never use a service_role or secret key.
+
+const SUPABASE_KEY = "sb_publishable_96MqmQ4KBf_WCcpxXCB77Q_LVYCGcUY";
+
+const OWNER_ID = "2b972149-4b44-4179-b35b-d5b0febacb71";
+
+const db = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
 );
 
-  if (sort.value === "low") {
-    results.sort((a,b) => a.price - b.price);
-  }
 
-  if (sort.value === "high") {
-    results.sort((a,b) => b.price - a.price);
-  }
+// =========================================
+// 2. GLOBAL VARIABLES
+// =========================================
 
-  grid.innerHTML = results.map(car => `
-    <article class="car-card">
-      <img src="${car.image}" alt="${car.name}" loading="lazy">
-      <div class="car-info">
-        <span class="car-type">${car.type.toUpperCase()}</span>
-${car.badge ? `<span class="car-badge">${car.badge}</span>` : ""}
-        <h3>${car.name}</h3>
-        <p class="car-specs">${car.year} &nbsp; · &nbsp; ${car.mileage}</p>
-        <div class="car-price">$${car.price.toLocaleString("en-US")}</div>
-        <button class="details-btn" data-name="${car.name}">
-          VIEW VEHICLE DETAILS ↗
-        </button>
-      </div>
-    </article>
-  `).join("") || "<p>No vehicles found. Try another search.</p>";
+let vehicles = [];
+let selectedVehicle = null;
+let currentUser = null;
+let editingVehicleId = null;
 
-  document.querySelectorAll(".details-btn").forEach(button => {
-    button.addEventListener("click", () => {
-      const car = cars.find(item => item.name === button.dataset.name);
+const vehiclePhotoIndexes = {};
 
-      document.getElementById("modalName").textContent = car.name;
-      document.getElementById("modalPrice").textContent =
-        "$" + car.price.toLocaleString("en-US");
-      document.getElementById("modalSpecs").textContent =
-        `${car.year} · ${car.type} · ${car.mileage} · ${car.fuel} · ${car.transmission} · ${car.engine}`;
-      document.getElementById("modalImage").src = car.images ? car.images[0] : car.image;
-      const gallery = document.getElementById("modalGallery");
-const galleryImages = car.images || [car.image];
 
-gallery.innerHTML = galleryImages.map((image, index) => `
-  <button class="gallery-thumb ${index === 0 ? "active" : ""}" type="button">
-    <img src="${image}" alt="Vehicle photo ${index + 1}">
-  </button>
-`).join("");
+// =========================================
+// 3. SECURITY HELPER
+// =========================================
 
-gallery.querySelectorAll(".gallery-thumb").forEach((thumb, index) => {
-  thumb.addEventListener("click", () => {
-    document.getElementById("modalImage").src = galleryImages[index];
+function safe(value) {
 
-    gallery.querySelectorAll(".gallery-thumb").forEach(item => {
-      item.classList.remove("active");
-    });
+  return String(value ?? "").replace(/[&<>"']/g, character => ({
+    "&": "&amp;",
+    "<": "&lt;",
+    ">": "&gt;",
+    '"': "&quot;",
+    "'": "&#39;"
+  })[character]);
 
-    thumb.classList.add("active");
-  });
-});
-
-      document.getElementById("modalEnquire").onclick = () => {
-        document.getElementById("carModal").classList.remove("show");
-        document.getElementById("customerMessage").value =
-          `I'm interested in the ${car.name}. Please provide more information.`;
-      };
-
-      document.getElementById("carModal").classList.add("show");
-    });
-  });
 }
 
-search.addEventListener("input", renderCars);
-category.addEventListener("change", renderCars);
-document.getElementById("maxPrice").addEventListener("input", renderCars);
-sort.addEventListener("change", renderCars);
 
-document.getElementById("closeModal").addEventListener("click", () => {
-  document.getElementById("carModal").classList.remove("show");
-});
+// =========================================
+// 4. OWNER CHECK
+// =========================================
 
-document.getElementById("carModal").addEventListener("click", event => {
-  if (event.target.id === "carModal") {
-    event.currentTarget.classList.remove("show");
-  }
-});
+function isAuthorisedOwner() {
 
-document.getElementById("contactForm").addEventListener("submit", event => {
-  event.preventDefault();
+  return Boolean(
+    currentUser &&
+    currentUser.id === OWNER_ID
+  );
 
-  const name = document.getElementById("customerName").value;
-  const email = document.getElementById("customerEmail").value;
-  const message = document.getElementById("customerMessage").value;
+}
 
- const subject = encodeURIComponent("Vehicle enquiry from " + name);
 
-const body = encodeURIComponent(
-  `Name: ${name}\nEmail: ${email}\n\nMessage: ${message}`
-);
+// =========================================
+// 5. VEHICLE PHOTO PREVIEW
+// =========================================
 
-alert("Your enquiry has been prepared successfully!");
-});
+const carImageInput =
+  document.getElementById("car-images");
 
-renderCars();
-const backToTop = document.getElementById("backToTop");
+const carImagePreview =
+  document.getElementById("car-image-preview");
 
-window.addEventListener("scroll", () => {
-  if (window.scrollY > 400) {
-    backToTop.classList.add("show");
-  } else {
-    backToTop.classList.remove("show");
-  }
-});
+let previewURLs = [];
 
-backToTop.addEventListener("click", () => {
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
+if (carImageInput && carImagePreview) {
+
+  carImageInput.addEventListener("change", () => {
+
+    previewURLs.forEach(url => URL.revokeObjectURL(url));
+
+    previewURLs = [];
+
+    carImagePreview.innerHTML = "";
+
+    const files = Array.from(carImageInput.files || []);
+
+    files.forEach(file => {
+
+      if (!file.type.startsWith("image/")) return;
+
+      const imageURL = URL.createObjectURL(file);
+
+      previewURLs.push(imageURL);
+
+      const image = document.createElement("img");
+
+      image.src = imageURL;
+
+      image.alt = "Vehicle photo preview";
+
+      carImagePreview.appendChild(image);
+
+    });
+
   });
+
+}
+
+
+// =========================================
+// 6. LOAD ONLINE VEHICLES
+// =========================================
+
+async function loadVehicles() {
+
+  const container =
+    document.getElementById("vehicle-list");
+
+  if (container) {
+    container.innerHTML =
+      "<p>Loading online inventory...</p>";
+  }
+
+  const { data, error } = await db
+    .from("vehicles")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+  if (error) {
+
+    if (container) {
+      container.innerHTML =
+        "<p>Could not load vehicles: " +
+        safe(error.message) +
+        "</p>";
+    }
+
+    console.error("Vehicle loading error:", error);
+
+    return;
+
+  }
+
+  vehicles = data || [];
+
+  // Remove photo indexes for vehicles no longer in inventory.
+
+  Object.keys(vehiclePhotoIndexes).forEach(id => {
+
+    if (!vehicles.some(car => car.id === id)) {
+      delete vehiclePhotoIndexes[id];
+    }
+
+  });
+
+  renderVehicles();
+
+  renderAdminVehicles();
+
+}
+
+
+// =========================================
+// 7. DISPLAY PUBLIC VEHICLES
+// MULTI-PHOTO VEHICLE GALLERIES
+// =========================================
+
+function renderVehicles() {
+
+  const container =
+    document.getElementById("vehicle-list");
+
+  if (!container) return;
+
+  if (!vehicles.length) {
+
+    container.innerHTML =
+      "<p>No vehicles available right now.</p>";
+
+    return;
+
+  }
+
+  container.innerHTML = `
+    <div class="vehicle-grid">
+
+      ${vehicles.map(car => {
+
+        const images = Array.isArray(car.images)
+          ? car.images
+          : [];
+
+        const totalImages = images.length;
+
+        const currentIndex = totalImages
+          ? (vehiclePhotoIndexes[car.id] || 0) % totalImages
+          : 0;
+
+        const currentImage = images[currentIndex] || "";
+
+        const price = Number(car.price || 0)
+          .toLocaleString("en-US");
+
+        const status = String(car.status || "Available");
+
+        const sold = status.toLowerCase() === "sold";
+
+        return `
+
+          <article class="vehicle-card">
+
+            <div class="vehicle-gallery">
+
+              ${
+                currentImage
+                  ? `
+                    <img
+                      class="vehicle-main-image"
+                      src="${safe(currentImage)}"
+                      alt="${safe(car.name)}"
+                      loading="lazy"
+                    >
+                  `
+                  : `
+                    <div class="vehicle-main-image vehicle-placeholder">
+                      APEX MOTORS
+                    </div>
+                  `
+              }
+
+              ${
+                totalImages > 1
+                  ? `
+
+                    <button
+                      type="button"
+                      class="gallery-arrow gallery-prev"
+                      data-gallery-action="prev"
+                      data-car-id="${safe(car.id)}"
+                      aria-label="Previous photo"
+                    >
+                      &#10094;
+                    </button>
+
+                    <button
+                      type="button"
+                      class="gallery-arrow gallery-next"
+                      data-gallery-action="next"
+                      data-car-id="${safe(car.id)}"
+                      aria-label="Next photo"
+                    >
+                      &#10095;
+                    </button>
+
+                    <span class="gallery-count">
+                      ${currentIndex + 1} / ${totalImages}
+                    </span>
+
+                  `
+                  : ""
+              }
+
+            </div>
+
+            ${
+              totalImages > 1
+                ? `
+
+                  <div class="gallery-thumbnails">
+
+                    ${images.map((image, index) => `
+
+                      <img
+                        src="${safe(image)}"
+                        alt="Photo ${index + 1} of ${safe(car.name)}"
+                        class="gallery-thumb ${
+                          index === currentIndex ? "active" : ""
+                        }"
+                        data-gallery-action="select"
+                        data-car-id="${safe(car.id)}"
+                        data-photo-index="${index}"
+                        loading="lazy"
+                      >
+
+                    `).join("")}
+
+                  </div>
+
+                `
+                : ""
+            }
+
+            <div class="vehicle-info">
+
+              ${
+                car.featured
+                  ? `<span class="featured">FEATURED VEHICLE</span>`
+                  : ""
+              }
+
+              <h3>${safe(car.name)}</h3>
+
+              <div class="price">$${price}</div>
+
+              <p>
+                ${safe(car.year)} ·
+                ${safe(car.category)}
+              </p>
+
+              <p>
+                ${safe(car.mileage || "Mileage not specified")} miles ·
+                ${safe(car.transmission || "Transmission not specified")}
+              </p>
+
+              <p>
+                ${safe(car.fuel || "Fuel not specified")}
+              </p>
+
+              <p class="status ${sold ? "sold" : ""}">
+                ${sold ? "SOLD" : "AVAILABLE"}
+              </p>
+
+              <button
+                type="button"
+                class="gold-button"
+                data-enquiry-id="${safe(car.id)}"
+                ${sold ? "disabled" : ""}
+              >
+                ${sold ? "Vehicle Sold" : "Enquire Now"}
+              </button>
+
+            </div>
+
+          </article>
+
+        `;
+
+      }).join("")}
+
+    </div>
+  `;
+
+
+  // GALLERY AND ENQUIRY CLICK HANDLER
+
+  container.onclick = event => {
+
+    // PHOTO GALLERY
+
+    const galleryControl =
+      event.target.closest("[data-gallery-action]");
+
+    if (galleryControl) {
+
+      const carId = galleryControl.dataset.carId;
+
+      const car = vehicles.find(item => item.id === carId);
+
+      if (!car || !Array.isArray(car.images)) return;
+
+      const total = car.images.length;
+
+      if (!total) return;
+
+      const current = vehiclePhotoIndexes[carId] || 0;
+
+      const action = galleryControl.dataset.galleryAction;
+
+      if (action === "next") {
+
+        vehiclePhotoIndexes[carId] =
+          (current + 1) % total;
+
+      }
+
+      if (action === "prev") {
+
+        vehiclePhotoIndexes[carId] =
+          (current - 1 + total) % total;
+
+      }
+
+      if (action === "select") {
+
+        vehiclePhotoIndexes[carId] =
+          Number(galleryControl.dataset.photoIndex);
+
+      }
+
+      renderVehicles();
+
+      return;
+
+    }
+
+
+    // CUSTOMER ENQUIRY BUTTON
+
+    const enquiryButton =
+      event.target.closest("[data-enquiry-id]");
+
+    if (enquiryButton) {
+
+      openEnquiry(enquiryButton.dataset.enquiryId);
+
+    }
+
+  };
+
+}
+
+
+// =========================================
+// 8. CUSTOMER ENQUIRY FORM
+// =========================================
+
+function openEnquiry(vehicleId) {
+
+  selectedVehicle =
+    vehicles.find(car => car.id === vehicleId);
+
+  if (!selectedVehicle) return;
+
+  const carName =
+    document.getElementById("enquiry-car-name");
+
+  const message =
+    document.getElementById("enquiry-message");
+
+  const modal =
+    document.getElementById("enquiry-modal");
+
+  if (carName) {
+    carName.textContent = selectedVehicle.name;
+  }
+
+  if (message) {
+    message.textContent = "";
+  }
+
+  if (modal) {
+    modal.hidden = false;
+  }
+
+}
+
+
+const closeModal =
+  document.getElementById("close-modal");
+
+if (closeModal) {
+
+  closeModal.addEventListener("click", () => {
+
+    document.getElementById("enquiry-modal").hidden = true;
+
+  });
+
+}
+
+
+const sendEnquiryButton =
+  document.getElementById("send-enquiry");
+
+if (sendEnquiryButton) {
+
+  sendEnquiryButton.addEventListener("click", async () => {
+
+    const message =
+      document.getElementById("enquiry-message");
+
+    const customerName =
+      document.getElementById("customer-name").value.trim();
+
+    const customerEmail =
+      document.getElementById("customer-email").value.trim();
+
+    const customerPhone =
+      document.getElementById("customer-phone").value.trim();
+
+    const customerMessage =
+      document.getElementById("customer-message").value.trim();
+
+    if (
+      !selectedVehicle ||
+      !customerName ||
+      !customerEmail ||
+      !customerPhone
+    ) {
+
+      message.textContent =
+        "Please complete your name, email and phone number.";
+
+      return;
+
+    }
+
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(customerEmail)) {
+
+      message.textContent =
+        "Please enter a valid email address.";
+
+      return;
+
+    }
+
+    sendEnquiryButton.disabled = true;
+
+    message.textContent = "Sending enquiry...";
+
+    try {
+
+      const { error } = await db
+        .from("enquiries")
+        .insert({
+
+          vehicle_id: selectedVehicle.id,
+
+          vehicle_name: selectedVehicle.name,
+
+          customer_name: customerName,
+
+          customer_email: customerEmail,
+
+          customer_phone: customerPhone,
+
+          message: customerMessage
+
+        });
+
+      if (error) throw error;
+
+      message.textContent =
+        "Enquiry submitted successfully! Thank you.";
+
+      document.getElementById("customer-name").value = "";
+
+      document.getElementById("customer-email").value = "";
+
+      document.getElementById("customer-phone").value = "";
+
+      document.getElementById("customer-message").value = "";
+
+    } catch (error) {
+
+      message.textContent =
+        "Could not send: " + error.message;
+
+    } finally {
+
+      sendEnquiryButton.disabled = false;
+
+    }
+
+  });
+
+}
+
+
+// =========================================
+// 9. ADMIN ENQUIRY DASHBOARD
+// =========================================
+
+async function loadAdminEnquiries() {
+
+  const container =
+    document.getElementById("admin-enquiry-list");
+
+  const count =
+    document.getElementById("enquiry-count");
+
+  if (!container || !count) return;
+
+  if (!isAuthorisedOwner()) {
+
+    container.innerHTML = "";
+
+    count.textContent = "Owner access required.";
+
+    return;
+
+  }
+
+  container.innerHTML =
+    "<p>Loading customer enquiries...</p>";
+
+  count.textContent = "Checking database...";
+
+  const { data, error } = await db
+    .from("enquiries")
+    .select("*")
+    .order("created_at", { ascending: false });
+
+  if (error) {
+
+    container.innerHTML =
+      "<p>Could not load enquiries: " +
+      safe(error.message) +
+      "</p>";
+
+    count.textContent =
+      "Unable to load enquiries.";
+
+    return;
+
+  }
+
+  const enquiries = data || [];
+
+  count.textContent =
+    enquiries.length +
+    (
+      enquiries.length === 1
+        ? " customer enquiry received"
+        : " customer enquiries received"
+    );
+
+  if (!enquiries.length) {
+
+    container.innerHTML =
+      "<p>No customer enquiries yet. New messages will appear here.</p>";
+
+    return;
+
+  }
+
+  container.innerHTML = enquiries.map(enquiry => `
+
+    <article class="admin-car">
+
+      <p class="eyebrow">CUSTOMER ENQUIRY</p>
+
+      <h3>${safe(enquiry.customer_name)}</h3>
+
+      <p>
+        <strong>Vehicle:</strong>
+        ${safe(enquiry.vehicle_name)}
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:${safe(enquiry.customer_email)}">
+          ${safe(enquiry.customer_email)}
+        </a>
+      </p>
+
+      <p>
+        <strong>Phone:</strong>
+        <a href="tel:${safe(enquiry.customer_phone)}">
+          ${safe(enquiry.customer_phone)}
+        </a>
+      </p>
+
+      <p><strong>Message:</strong></p>
+
+      <p>${safe(enquiry.message || "No message provided.")}</p>
+
+      <p>
+        <strong>Received:</strong>
+        ${
+          enquiry.created_at
+            ? safe(new Date(enquiry.created_at).toLocaleString())
+            : "Date unavailable"
+        }
+      </p>
+
+    </article>
+
+  `).join("");
+
+}
+
+
+// REFRESH ENQUIRIES
+
+const refreshEnquiriesButton =
+  document.getElementById("refresh-enquiries");
+
+if (refreshEnquiriesButton) {
+
+  refreshEnquiriesButton.addEventListener(
+    "click",
+    loadAdminEnquiries
+  );
+
+}
+
+
+// =========================================
+// 10. ADMIN LOGIN
+// =========================================
+
+const loginSection =
+  document.getElementById("admin-login");
+
+const dashboard =
+  document.getElementById("admin-dashboard");
+
+const loginMessage =
+  document.getElementById("login-message");
+
+
+const loginButton =
+  document.getElementById("login-button");
+
+if (loginButton) {
+
+  loginButton.addEventListener("click", async () => {
+
+    const email =
+      document.getElementById("admin-email").value.trim();
+
+    const password =
+      document.getElementById("admin-password").value;
+
+    if (!email || !password) {
+
+      loginMessage.textContent =
+        "Enter your email and password.";
+
+      return;
+
+    }
+
+    loginButton.disabled = true;
+
+    loginMessage.textContent = "Signing in...";
+
+    try {
+
+      const { error } = await db.auth.signInWithPassword({
+        email,
+        password
+      });
+
+      if (error) throw error;
+
+      loginMessage.textContent =
+        "Checking account permissions...";
+
+    } catch (error) {
+
+      loginMessage.textContent =
+        "Login failed: " + error.message;
+
+    } finally {
+
+      loginButton.disabled = false;
+
+    }
+
+  });
+
+}
+
+
+// =========================================
+// 11. CHECK SIGNED-IN USER
+// =========================================
+
+async function updateAdminView(session) {
+
+  currentUser = session?.user || null;
+
+  const isOwner = isAuthorisedOwner();
+
+  if (loginSection) {
+    loginSection.hidden = isOwner;
+  }
+
+  if (dashboard) {
+    dashboard.hidden = !isOwner;
+  }
+
+  if (isOwner) {
+
+    const welcome =
+      document.getElementById("admin-welcome");
+
+    if (welcome) {
+
+      welcome.textContent =
+        "Welcome, authorised dealership owner.";
+
+    }
+
+    await loadVehicles();
+
+    await loadAdminEnquiries();
+
+  } else if (currentUser) {
+
+    if (loginMessage) {
+
+      loginMessage.textContent =
+        "This account is not authorised to manage this dealership.";
+
+    }
+
+    await db.auth.signOut();
+
+  }
+
+}
+
+
+// AUTH STATE LISTENER
+
+db.auth.onAuthStateChange((event, session) => {
+
+  // Run outside the auth callback to avoid blocking Supabase auth.
+
+  Promise.resolve().then(() => updateAdminView(session));
+
 });
+
+
+// =========================================
+// 12. ADMIN SIGN OUT
+// =========================================
+
+const logoutButton =
+  document.getElementById("logout-button");
+
+if (logoutButton) {
+
+  logoutButton.addEventListener("click", async () => {
+
+    const { error } = await db.auth.signOut();
+
+    if (error) {
+
+      const message =
+        document.getElementById("admin-message");
+
+      if (message) {
+        message.textContent = error.message;
+      }
+
+    }
+
+  });
+
+}
+
+
+// =========================================
+// 13. ADD + EDIT VEHICLES
+// MULTI-PHOTO UPLOADS
+// =========================================
+
+const addCarButton =
+  document.getElementById("add-car-button");
+
+const imageInput =
+  document.getElementById("car-images");
+
+const imagePreview =
+  document.getElementById("car-image-preview");
+
+
+// Create a cancel-edit button automatically.
+
+let cancelEditButton =
+  document.getElementById("cancel-edit-button");
+
+if (addCarButton && !cancelEditButton) {
+
+  cancelEditButton = document.createElement("button");
+
+  cancelEditButton.type = "button";
+  cancelEditButton.id = "cancel-edit-button";
+  cancelEditButton.className = "dark-button";
+  cancelEditButton.textContent = "CANCEL EDIT";
+  cancelEditButton.hidden = true;
+
+  addCarButton.insertAdjacentElement(
+    "afterend",
+    cancelEditButton
+  );
+
+}
+
+
+// RESET FORM
+
+function resetVehicleForm() {
+
+  editingVehicleId = null;
+
+  [
+    "car-name",
+    "car-price",
+    "car-year",
+    "car-category",
+    "car-mileage",
+    "car-transmission",
+    "car-fuel"
+  ].forEach(id => {
+
+    const field = document.getElementById(id);
+
+    if (field) field.value = "";
+
+  });
+
+  if (imageInput) imageInput.value = "";
+
+  if (imagePreview) imagePreview.innerHTML = "";
+
+  previewURLs.forEach(url => URL.revokeObjectURL(url));
+
+  previewURLs = [];
+
+  const featured = document.getElementById("car-featured");
+
+  if (featured) featured.checked = false;
+
+  addCarButton.textContent = "ADD VEHICLE";
+
+  cancelEditButton.hidden = true;
+
+}
+
+
+// CANCEL EDIT
+
+if (cancelEditButton) {
+
+  cancelEditButton.addEventListener("click", () => {
+
+    resetVehicleForm();
+
+    const message = document.getElementById("admin-message");
+
+    if (message) message.textContent = "Editing cancelled.";
+
+  });
+
+}
+
+
+// LOAD VEHICLE INTO FORM
+
+function editVehicle(vehicleId) {
+
+  if (!isAuthorisedOwner()) return;
+
+  const car = vehicles.find(item => item.id === vehicleId);
+
+  if (!car) return;
+
+  editingVehicleId = vehicleId;
+
+  document.getElementById("car-name").value = car.name || "";
+  document.getElementById("car-price").value = car.price || "";
+  document.getElementById("car-year").value = car.year || "";
+  document.getElementById("car-category").value = car.category || "";
+  document.getElementById("car-mileage").value = car.mileage || "";
+  document.getElementById("car-transmission").value = car.transmission || "";
+  document.getElementById("car-fuel").value = car.fuel || "";
+
+  document.getElementById("car-featured").checked =
+    Boolean(car.featured);
+
+  if (imageInput) imageInput.value = "";
+
+  if (imagePreview) {
+
+    imagePreview.innerHTML = "";
+
+    const existingImages = Array.isArray(car.images)
+      ? car.images
+      : [];
+
+    existingImages.forEach(url => {
+
+      const image = document.createElement("img");
+
+      image.src = url;
+      image.alt = "Existing vehicle photo";
+
+      imagePreview.appendChild(image);
+
+    });
+
+  }
+
+  addCarButton.textContent = "SAVE CHANGES";
+
+  cancelEditButton.hidden = false;
+
+  const message = document.getElementById("admin-message");
+
+  if (message) {
+    message.textContent =
+      "Editing " + car.name + ". Existing photos will be kept.";
+  }
+
+  document.getElementById("car-name").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+
+}
+
+
+// ADD OR SAVE VEHICLE
+
+if (addCarButton) {
+
+  addCarButton.addEventListener("click", async () => {
+
+    const message =
+      document.getElementById("admin-message");
+
+    if (!isAuthorisedOwner()) {
+
+      message.textContent =
+        "Please sign in as the authorised owner.";
+
+      return;
+
+    }
+
+    const name =
+      document.getElementById("car-name").value.trim();
+
+    const price =
+      Number(document.getElementById("car-price").value);
+
+    const year =
+      Number(document.getElementById("car-year").value);
+
+    const category =
+      document.getElementById("car-category").value.trim();
+
+    const files =
+      Array.from(imageInput?.files || []);
+
+    if (!name || !price || !year || !category) {
+
+      message.textContent =
+        "Please complete name, price, year and category.";
+
+      return;
+
+    }
+
+    if (
+      !Number.isFinite(price) ||
+      price <= 0 ||
+      !Number.isInteger(year) ||
+      year < 1900 ||
+      year > new Date().getFullYear() + 1
+    ) {
+
+      message.textContent =
+        "Please enter a valid price and vehicle year.";
+
+      return;
+
+    }
+
+    if (files.length > 10) {
+
+      message.textContent =
+        "Please select no more than 10 new photos.";
+
+      return;
+
+    }
+
+    const invalidFile = files.find(file =>
+      !file.type.startsWith("image/") ||
+      file.size > 5 * 1024 * 1024
+    );
+
+    if (invalidFile) {
+
+      message.textContent =
+        "Use image files smaller than 5 MB each.";
+
+      return;
+
+    }
+
+    addCarButton.disabled = true;
+
+    const uploadedPaths = [];
+    const newImageURLs = [];
+
+    try {
+
+      // UPLOAD NEW PHOTOS
+
+      message.textContent = "Uploading photos...";
+
+      for (const file of files) {
+
+        const extension =
+          (file.name.split(".").pop() || "jpg")
+            .toLowerCase()
+            .replace(/[^a-z0-9]/g, "");
+
+        const filePath =
+          `${crypto.randomUUID()}.${extension}`;
+
+        const { error: uploadError } = await db.storage
+          .from("vehicle-images")
+          .upload(filePath, file, {
+            cacheControl: "3600",
+            upsert: false
+          });
+
+        if (uploadError) throw uploadError;
+
+        uploadedPaths.push(filePath);
+
+        const { data } = db.storage
+          .from("vehicle-images")
+          .getPublicUrl(filePath);
+
+        newImageURLs.push(data.publicUrl);
+
+      }
+
+
+      // VEHICLE DETAILS
+
+      const vehicleData = {
+
+        name,
+
+        price,
+
+        year,
+
+        category,
+
+        mileage:
+          document.getElementById("car-mileage").value.trim(),
+
+        transmission:
+          document.getElementById("car-transmission").value.trim(),
+
+        fuel:
+          document.getElementById("car-fuel").value.trim(),
+
+        featured:
+          document.getElementById("car-featured").checked
+
+      };
+
+
+      // EDIT EXISTING VEHICLE
+
+      if (editingVehicleId) {
+
+        const existingCar =
+          vehicles.find(car => car.id === editingVehicleId);
+
+        if (!existingCar) {
+          throw new Error("Vehicle could not be found.");
+        }
+
+        const existingImages =
+          Array.isArray(existingCar.images)
+            ? existingCar.images
+            : [];
+
+        vehicleData.images = [
+          ...existingImages,
+          ...newImageURLs
+        ];
+
+        message.textContent = "Saving vehicle changes...";
+
+        const { error } = await db
+          .from("vehicles")
+          .update(vehicleData)
+          .eq("id", editingVehicleId);
+
+        if (error) throw error;
+
+        message.textContent =
+          "Vehicle updated successfully!";
+
+      } else {
+
+        // ADD NEW VEHICLE
+
+        vehicleData.status = "Available";
+        vehicleData.images = newImageURLs;
+
+        message.textContent =
+          "Saving new vehicle...";
+
+        const { error } = await db
+          .from("vehicles")
+          .insert(vehicleData);
+
+        if (error) throw error;
+
+        message.textContent =
+          "Vehicle and photos added successfully!";
+
+      }
+
+
+      // SUCCESS
+
+      resetVehicleForm();
+
+      await loadVehicles();
+
+    } catch (error) {
+
+      console.error("Vehicle save error:", error);
+
+      // CLEAN UP NEW PHOTOS IF SAVE FAILS
+
+      if (uploadedPaths.length) {
+
+        const { error: cleanupError } = await db.storage
+          .from("vehicle-images")
+          .remove(uploadedPaths);
+
+        if (cleanupError) {
+          console.error("Photo cleanup failed:", cleanupError);
+        }
+
+      }
+
+      message.textContent =
+        "Could not save vehicle: " + error.message;
+
+    } finally {
+
+      addCarButton.disabled = false;
+
+    }
+
+  });
+
+}
+
+
+
+
+// =========================================
+// 14. ADMIN INVENTORY CONTROLS
+// =========================================
+
+function renderAdminVehicles() {
+
+  const container =
+    document.getElementById("admin-vehicle-list");
+
+  if (!container) return;
+
+  if (!vehicles.length) {
+
+    container.innerHTML =
+      "<p>No vehicles to manage.</p>";
+
+    return;
+
+  }
+
+  container.innerHTML = vehicles.map(car => `
+
+    <div class="admin-car">
+
+      <strong>${safe(car.name)}</strong>
+
+      <p>
+        ${safe(car.status)}
+        ·
+        $${Number(car.price || 0).toLocaleString("en-US")}
+      </p>
+
+      <button
+        type="button"
+        class="dark-button"
+        data-admin-action="edit"
+        data-car-id="${safe(car.id)}"
+      >
+        EDIT
+      </button>
+
+      <button
+        type="button"
+        class="dark-button"
+        data-admin-action="toggle"
+        data-car-id="${safe(car.id)}"
+      >
+        MARK ${
+          String(car.status).toLowerCase() === "available"
+            ? "SOLD"
+            : "AVAILABLE"
+        }
+      </button>
+
+      <button
+        type="button"
+        class="dark-button"
+        data-admin-action="delete"
+        data-car-id="${safe(car.id)}"
+      >
+        DELETE
+      </button>
+
+    </div>
+
+  `).join("");
+
+
+  container.onclick = event => {
+
+    const button =
+      event.target.closest("[data-admin-action]");
+
+    if (!button) return;
+
+    const vehicleId = button.dataset.carId;
+
+    const action = button.dataset.adminAction;
+
+    if (action === "edit") {
+      editVehicle(vehicleId);
+    }
+
+    if (action === "toggle") {
+      toggleVehicleStatus(vehicleId);
+    }
+
+    if (action === "delete") {
+      deleteVehicle(vehicleId);
+    }
+
+  };
+
+}
+
+
+// =========================================
+// 15. CHANGE VEHICLE STATUS
+// =========================================
+
+async function toggleVehicleStatus(vehicleId) {
+
+  const car =
+    vehicles.find(vehicle => vehicle.id === vehicleId);
+
+  if (!car || !isAuthorisedOwner()) return;
+
+  const newStatus =
+    String(car.status).toLowerCase() === "available"
+      ? "Sold"
+      : "Available";
+
+  const { error } = await db
+    .from("vehicles")
+    .update({ status: newStatus })
+    .eq("id", vehicleId);
+
+  if (error) {
+
+    alert("Update failed: " + error.message);
+
+    return;
+
+  }
+
+  await loadVehicles();
+
+}
+
+
+// =========================================
+// 16. DELETE VEHICLE
+// =========================================
+
+async function deleteVehicle(vehicleId) {
+
+  if (!isAuthorisedOwner()) return;
+
+  const confirmed =
+    confirm("Are you sure you want to delete this vehicle?");
+
+  if (!confirmed) return;
+
+  const { error } = await db
+    .from("vehicles")
+    .delete()
+    .eq("id", vehicleId);
+
+  if (error) {
+
+    alert("Delete failed: " + error.message);
+
+    return;
+
+  }
+
+  delete vehiclePhotoIndexes[vehicleId];
+
+  await loadVehicles();
+
+}
+
+
+// =========================================
+// 17. START WEBSITE
+// =========================================
+
+async function startWebsite() {
+
+  await loadVehicles();
+
+  const { data, error } = await db.auth.getSession();
+
+  if (error) {
+
+    console.error(
+      "Session check failed:",
+      error.message
+    );
+
+    return;
+
+  }
+
+  await updateAdminView(data.session);
+
+}
+
+startWebsite();
