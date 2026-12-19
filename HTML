@@ -1,0 +1,151 @@
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<header class="topbar">
+  <a class="logo" href="#home">APEX <span>MOTORS</span></a>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#inventory">Inventory</a>
+    <a href="#about">About</a>
+    <a href="#admin">Admin</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="eyebrow">THE ART OF DRIVING</p>
+
+    <h1>DRIVE YOUR<br><span>AMBITION.</span></h1>
+
+    <p class="hero-description">
+      A refined collection of exceptional automobiles.
+      Discover performance, elegance and distinction.
+    </p>
+
+    <a class="gold-button" href="#inventory">
+      EXPLORE COLLECTION
+    </a>
+
+    <p class="hero-note">QUALITY · PERFORMANCE · EXCELLENCE</p>
+  </div>
+</section>
+
+<section class="section" id="inventory">
+  <p class="eyebrow">CURATED FOR EXCELLENCE</p>
+  <h2>Our Collection</h2>
+  <p class="muted">
+    Explore our selection of premium pre-owned vehicles.
+  </p>
+
+  <div id="vehicle-list" class="vehicle-grid">
+    <p>Loading vehicles...</p>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <p class="eyebrow">THE APEX STANDARD</p>
+  <h2>More than a destination.<br>It's a driving experience.</h2>
+
+  <p>
+    At APEX MOTORS, we believe finding your next vehicle
+    should be as exceptional as driving it. Discover a
+    carefully selected collection where quality, performance
+    and elegance come together.
+  </p>
+</section>
+
+<section class="section admin-section" id="admin">
+  <p class="eyebrow">DEALERSHIP MANAGEMENT</p>
+  <h2>Admin Portal</h2>
+
+  <div id="admin-login" class="admin-panel">
+    <p>Sign in with your authorised dealership account.</p>
+
+    <input id="admin-email" type="email" placeholder="Admin email">
+    <input id="admin-password" type="password" placeholder="Password">
+
+    <button id="login-button" class="gold-button">SIGN IN</button>
+    <p id="login-message" class="message"></p>
+  </div>
+
+  <div id="admin-dashboard" class="admin-panel" hidden>
+
+    <div class="admin-heading">
+      <p id="admin-welcome">You are signed in.</p>
+      <button id="logout-button" class="dark-button">SIGN OUT</button>
+    </div>
+
+    <h3>Add a vehicle</h3>
+
+    <input id="car-name" placeholder="Vehicle name">
+    <input id="car-price" type="number" placeholder="Price (e.g. 62900)">
+    <input id="car-year" type="number" placeholder="Year">
+    <input id="car-category" placeholder="Category (e.g. Sedan)">
+    <input id="car-mileage" placeholder="Mileage (e.g. 18000 miles)">
+    <input id="car-transmission" placeholder="Transmission">
+    <input id="car-fuel" placeholder="Fuel type">
+
+    <label for="car-images">Vehicle photos</label>
+    <input id="car-images" type="file" accept="image/*" multiple>
+
+    <div id="car-image-preview" class="image-preview"></div>
+
+    <p class="form-hint">Select one or more vehicle photos.</p>
+
+    <label class="check-label">
+      <input id="car-featured" type="checkbox">
+      Featured vehicle
+    </label>
+
+    <button id="add-car-button" class="gold-button">ADD VEHICLE</button>
+    <p id="admin-message" class="message"></p>
+
+    <h3>Manage inventory</h3>
+    <div id="admin-vehicle-list"></div>
+
+    <div class="admin-enquiries">
+      <div class="admin-heading">
+        <div>
+          <p class="eyebrow">CUSTOMER MESSAGES</p>
+          <h3>Customer Enquiries</h3>
+        </div>
+
+        <button id="refresh-enquiries" class="dark-button">
+          REFRESH
+        </button>
+      </div>
+
+      <p id="enquiry-count">Loading enquiries...</p>
+      <div id="admin-enquiry-list"></div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>APEX MOTORS · DRIVE YOUR AMBITION.</p>
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<div id="enquiry-modal" class="modal" hidden>
+  <div class="modal-content">
+    <button id="close-modal" class="close-button">×</button>
+
+    <p class="eyebrow">YOUR NEXT JOURNEY STARTS HERE</p>
+    <h2>Enquire about this vehicle</h2>
+
+    <p id="enquiry-car-name"></p>
+
+    <input id="customer-name" placeholder="Your full name">
+    <input id="customer-email" type="email" placeholder="Your email">
+    <input id="customer-phone" placeholder="Your phone number">
+
+    <textarea id="customer-message" placeholder="Your message"></textarea>
+
+    <button id="send-enquiry" class="gold-button">
+      SEND ENQUIRY
+    </button>
+
+    <p id="enquiry-message" class="message"></p>
+  </div>
+</div>
